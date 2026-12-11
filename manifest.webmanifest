@@ -1,0 +1,11 @@
+{
+  "name": "Blakii Music",
+  "short_name": "Blakii",
+  "description": "Tu biblioteca musical personal.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09090d",
+  "theme_color": "#09090d",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
