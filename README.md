@@ -35,3 +35,4 @@ Luego abre `http://localhost:8000` en el mismo equipo.
 
 ## Privacidad
 Los archivos de audio se guardan localmente en IndexedDB. La búsqueda envía el texto consultado a la API pública de iTunes. Abrir YouTube navega al servicio de YouTube.
+Actualización de Blakii Music.
